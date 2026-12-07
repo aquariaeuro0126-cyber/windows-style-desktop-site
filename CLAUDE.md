@@ -8,6 +8,10 @@
 - **ファイル**: `desktop.html`
 - **リポジトリ**: `git@github.com:aquariaeuro0126-cyber/windows-style-desktop-site.git`
 
+## いまどこにいるか
+現在地（これまでの流れ・いまの状態・決まっていないこと）は
+Obsidian Vault の `~/Documents/AI-memo/【全体地図】Windows風デスクトップサイト.md` が正。作業の前に読む。
+
 ## アーキテクチャメモ
 
 - `state.items` ── 全アイコンを格納するフラット配列。フォルダ内アイコンは `parentId` で識別。配列の順序が描画順に直結する。
